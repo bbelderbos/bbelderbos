@@ -9,11 +9,11 @@ I've coached 150+ Python developers and now co-run the [Scripter to Rust](https:
 
 ## Latest posts
 
+- [Your Engineering Vocabulary Is Your Prompt](https://belderbos.dev/blog/engineering-vocabulary-is-your-prompt/)
 - [Automation doesn't remove the person who signs off](https://belderbos.dev/blog/design-for-the-person-who-signs-off/)
 - [How to enforce least privilege with httpx](https://belderbos.dev/blog/hand-out-a-client-that-cant/)
 - [Turn your best teaching analogy into a carousel](https://belderbos.dev/blog/similes-analogy-to-carousel/)
 - [Give Your AI Reviewer the Spec, Not Just the Diff](https://belderbos.dev/blog/give-the-reviewer-the-spec/)
-- [How Rust Runs in the Browser (with wasm-bindgen)](https://belderbos.dev/blog/how-rust-runs-in-the-browser-wasm-bindgen/)
 
 ## Connect
 
