@@ -17,11 +17,11 @@ I write at [belderbos.dev/blog](https://belderbos.dev/blog/) and make videos on 
 
 ## Latest posts
 
+- [SQLite + Litestream: how I run 4 apps for ~$10/month](https://belderbos.dev/blog/running-four-apps-for-eleven-dollars/)
 - [Your Engineering Vocabulary Is Your Prompt](https://belderbos.dev/blog/engineering-vocabulary-is-your-prompt/)
 - [Automation doesn't remove the person who signs off](https://belderbos.dev/blog/design-for-the-person-who-signs-off/)
 - [How to enforce least privilege with httpx](https://belderbos.dev/blog/hand-out-a-client-that-cant/)
 - [Turn your best teaching analogy into a carousel](https://belderbos.dev/blog/similes-analogy-to-carousel/)
-- [Give Your AI Reviewer the Spec, Not Just the Diff](https://belderbos.dev/blog/give-the-reviewer-the-spec/)
 
 ## Connect
 
