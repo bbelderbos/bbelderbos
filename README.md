@@ -1,11 +1,19 @@
 # Hi, I'm Bob
 
-I turn manual business processes into software that runs: spreadsheets, copy-paste workflows and email chains become small, reliable Python systems. Each project starts with a fixed-price [Scope First Audit](https://belderbos.dev/consulting/).
+I help companies automate manual work, connect their systems and put AI to practical use. I build small, reliable software systems and provide hands-on technical advisory.
 
-I've coached 150+ Python developers and now co-run the [Scripter to Rust](https://scriptertorust.com) and [Python Agentic AI](https://pythonagenticai.com) cohorts. I co-founded [Pybites](https://pybit.es), where I built the [Python](https://pybitesplatform.com) and [Rust](https://rustplatform.com) coding platforms. I write at [belderbos.dev/blog](https://belderbos.dev/blog/) and make videos on [YouTube](https://www.youtube.com/@belderbos-dev).
+20 years building production software, including 13 at Sun Microsystems and Oracle.
 
-- 🏢 **Companies:** [belderbos.dev/consulting](https://belderbos.dev/consulting/)
-- 🧑‍💻 **Developers:** [belderbos.dev/coaching](https://belderbos.dev/coaching/)
+**Workflow first. AI second.**
+
+I co-founded [Pybites](https://pybit.es), built the [Python](https://pybitesplatform.com) and [Rust](https://rustplatform.com) coding platforms, and have coached 150+ developers.
+
+I teach software engineering through 1:1 coaching, [self-paced courses](https://belderbos.dev/courses/) and the [Scripter to Rust](https://scriptertorust.com) cohort.
+
+I write at [belderbos.dev/blog](https://belderbos.dev/blog/) and make videos on [YouTube](https://www.youtube.com/@belderbos-dev).
+
+- 🏢 **Companies:** [Automation, AI and technical advisory](https://belderbos.dev/consulting/)
+- 🧑‍💻 **Developers:** [Coaching](https://belderbos.dev/coaching/) · [Courses](https://belderbos.dev/courses/)
 
 ## Latest posts
 
