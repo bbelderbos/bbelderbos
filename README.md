@@ -17,11 +17,11 @@ I write at [belderbos.dev/blog](https://belderbos.dev/blog/) and make videos on 
 
 ## Latest posts
 
+- [Seven new Python features worth trying](https://belderbos.dev/blog/seven-python-features-worth-trying/)
 - [The first app that fast-tracked my engineering career](https://belderbos.dev/blog/first-app-fast-tracked-my-career/)
 - [Practice Bash, Vim, and Git before things break](https://belderbos.dev/blog/terminal-mastery/)
 - [SQLite + Litestream: how I run 4 apps for ~$10/month](https://belderbos.dev/blog/running-four-apps-for-eleven-dollars/)
 - [Your Engineering Vocabulary Is Your Prompt](https://belderbos.dev/blog/engineering-vocabulary-is-your-prompt/)
-- [Automation doesn't remove the person who signs off](https://belderbos.dev/blog/design-for-the-person-who-signs-off/)
 
 ## Connect
 
